@@ -1,4 +1,3 @@
-Welcome to the pagst wiki!
 #+title: PAGST Templates
 #+AUTHOR: caubert + jo3-l
 "Documentation is for users." // Rob Pike
