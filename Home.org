@@ -1,4 +1,4 @@
-#+title: PAGST Templates
+#+title: PAGSTRTFM
 #+AUTHOR: caubert + jo3-l
 
 [[https://i.imgur.com/GkvMq0I.png][https://i.imgur.com/GkvMq0I.png]]
