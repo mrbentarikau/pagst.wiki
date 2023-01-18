@@ -1,5 +1,8 @@
 #+title: PAGST Templates
 #+AUTHOR: caubert + jo3-l
+
+[[https://i.imgur.com/GkvMq0I.png][https://i.imgur.com/GkvMq0I.png]]
+
 "Documentation is for users." // Rob Pike
 * Table of Contents :TOC:QUOTE:
 :PROPERTIES:
