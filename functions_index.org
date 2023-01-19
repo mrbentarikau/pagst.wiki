@@ -177,7 +177,9 @@ ordinalize
 parseArgs
  .IsSet
  .Len
+ .Switch
  carg
+ cswitch
 sdict
  .Del
  .Get
