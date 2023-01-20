@@ -7,8 +7,10 @@ catfacts
 creminder
 clean
 customcommands
+forex
 giverep/takerep/rep
 help
+inspire
 listroles
 remindme
 replog
@@ -24,15 +26,16 @@ antiphish (manageSserver)
 banserverowner (botOwner)
 bash
 clean modified
-covidstats
+covidstats (disabled)
 dadjoke
 editchannelpermissions
 editrole
 exporcustomcommands
 exportuserdatabase
 getiplocation
-inspire
+isthereanydeal
 lockdown
+myanimelist
 openweathermap
 owldictionary
 quack
