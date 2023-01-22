@@ -58,7 +58,7 @@ Pipes are useful in select cases to shorten code and in some cases improve reada
 
 [[#table-of-contents][back to TOC]]
 
-* [[file:context_data.org][Context Data]]
+* [[file:context-data.org][Context Data]]
 ** [[file:context_data_index.org][Index]] for Context Data
 * [[file:functions.org][Template Functions]]
 ** [[file:functions_index.org][Index]] for Functions
