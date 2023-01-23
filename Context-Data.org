@@ -614,6 +614,8 @@ Database functions are covered in [[https://github.com/mrbentarikau/pagstrtfm/bl
 | .ExpiresAt | When entry will expire.                                                                                                   |              |
 | .Key       | The key of the entry.                                                                                                     |              |
 | .Value     | The value of the entry.                                                                                                   |              |
+| .ValueNum | The /float64/ value from numeric field.| \checkmark |
+| .ValueRaw | The value from raw dbEntry which can be of any type. | \checkmark |
 | .ValueSize | Returns the entry's value size in bytes.                                                                                  | \checkmark{} |
 [[#table-of-contents][back to TOC]]
 * Tickets
