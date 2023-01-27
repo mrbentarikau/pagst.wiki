@@ -164,6 +164,7 @@ dict
 editCCTriggerType
 exec
 execAdmin
+execBot
 getAuditLogEntries
 hasPrefix
 hasSuffix
