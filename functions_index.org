@@ -8,6 +8,8 @@ getChannelPins
 getChannelOrThread
 getPinCount
 getThread
+getThreadsAllActive
+getThreadsArchived
 
 # Database
 dbBottomEntries
