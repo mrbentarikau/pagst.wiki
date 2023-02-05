@@ -84,7 +84,7 @@ Fields documented as accessible on specific structures, like the context user .U
 | .Channel.Type                | The type of the channel.                                                                   |              |
 
 [[https://discordapp.com/developers/docs/resources/channel#channel-object][Channel object in Discord documentation]].\\
-Channel functions are covered in [[https://github.com/mrbentarikau/pagstrtfm/blob/master/functions.org#channel][functions]].
+Channel functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Functions#channel][functions]].
 
 [[#table-of-contents][back to TOC]]
 ** Guild/Server
@@ -195,7 +195,7 @@ Member functions are covered in [[file:functions.org][functions]].
 \star{} denotes field that will not have proper return when using ~getMessage~ function.
 
 [[https://discordapp.com/developers/docs/resources/channel#message-object][Message object in Discord documentation]].\\
-Message functions are covered in [[https://github.com/mrbentarikau/pagstrtfm/blob/master/functions.org#message][functions]].
+Message functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Functions#message][functions]].
 
 [[#table-of-contents][back to TOC]]
 ** Reaction
@@ -239,7 +239,7 @@ This is available and part of the dot only when the reaction trigger type is bei
 | .User.AvatarURL "256" | Gives the URL for user's avatar, argument "256" is the size of the picture and can increase/decrease twofold (e.g. 512, 1024 or 128, 64 etc.). |
 
 [[https://discordapp.com/developers/docs/resources/user#user-object][User object in Discord documentation.]]\\
-User functions are covered in [[https://github.com/mrbentarikau/pagstrtfm/blob/master/functions.org#user][functions]].
+User functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Functions#user][functions]].
 
 [[#table-of-contents][back to TOC]]
 * Actions
@@ -599,7 +599,7 @@ There can be 10 database interactions per CC, out of which dbTop/BottomEntries, 
 
 Learning resources covers database [[https://learn.yagpdb.xyz/intermediate/custom-command-database][more in-depth]].
 
-Database functions are covered in [[https://github.com/mrbentarikau/pagstrtfm/blob/master/functions.org#database][functions]].
+Database functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Functions#database][functions]].
 ** DBEntry
 
 |------------+---------------------------------------------------------------------------------------------------------------------------+--------------|
@@ -651,6 +651,6 @@ Time and duration types use Golang's time package library and its methods > http
 | .TimeMinute   | Variable of /time.Duration/ type and returns 1 minute > ~1m0s~.                                             |              |
 | .TimeSecond   | Variable of /time.Duration/ type and returns 1 second > ~1s~.                                               |              |
 | .UnixEpoch    | Gives you Unix Epoch time in /time.Time/.                                                                   |              |
-Time functions are covered [[https://github.com/mrbentarikau/pagstrtfm/blob/master/functions.org#time][here]].
+Time functions are covered [[https://github.com/mrbentarikau/pagst/wiki/Functions#time][here]].
 
 [[#table-of-contents][back to TOC]]
