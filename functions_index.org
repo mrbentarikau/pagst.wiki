@@ -222,6 +222,8 @@ targetHasRoleName
 # String manipulation
 joinStr
 lower
+normalizeAccents
+normalizeConfusables
 print
 printf
 println
@@ -231,6 +233,7 @@ reFindAllSubmatches
 reQuoteMeta
 reReplace
 reSplit
+sanitizeText
 slice
 split
 title
