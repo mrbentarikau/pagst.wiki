@@ -102,6 +102,7 @@ sub
 tan
 
 # Member
+getGuildMembers
 getTargetPermissionsIn
 editNickname
 getBotCount
