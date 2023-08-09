@@ -125,7 +125,7 @@ Channel functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Fu
 | ~.Guild.GetMemberPermissions~ channelID memberID memberRole | Calculates full [[https://discord.com/developers/docs/topics/permissions][permissions]] that the member has in the channel provided, taking  into account the roles of the member. Example: ~{{.Guild.GetMemberPermissions .Channel.ID .Member.User.ID .Member.Roles}}~ would retrieve the permissions integer the triggering member has in the context/triggering channel. |
 | ~.Guild.GetRole~ id                                         | Gets the [[https://discord.com/developers/docs/topics/permissions#role-object][role object]] with the integer ID provided, returning a struct of type /*discordgo.Role/.                                                                                                                                                                                                                |
 | ~.Guild.GetvoiceState~ userID                               | Gets the voice state of the user ID provided, returning a /*discordgo.VoiceState/.                                                                                                                                                                                                                              |
-| ~.Guild.IconURL~ "size"                       | Outputs the URL of guild's avatar/icon. Size argument is the size of the picture and can increase/decrease twofold (e.g. 512, 1024 or 128, 64 etc.).                                                                                                      |            
+| ~.Guild.IconURL~ ("size")                       | Outputs the URL of guild's avatar/icon. The optional size argument is the size of the picture and can increase/decrease twofold (e.g. 512, 1024 or 128, 64 etc.), defaults to "256".                                                                                                      |            
 [[https://discordapp.com/developers/docs/resources/guild#guild-object][Guild object in Discord documentation]].
 
 [[#table-of-contents][back to TOC]]
@@ -148,7 +148,7 @@ Channel functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Fu
 |-------------------------+--------------------------------------------------------------------------------------------------------------+-------|
 | Method                  | Description                                                                                                  | PAGST |
 |-------------------------+--------------------------------------------------------------------------------------------------------------+-------|
-| .Member.AvatarURL "256" | Gives the URL for member's avatar, argument "256" is the size of the picture and increases/decreses twofold. |       |
+| .Member.AvatarURL ("256") | Gives the URL for member's avatar, optional argument "256" is the size of the picture and increases/decreses twofold; default size is "256". |       |
 
 [[https://discordapp.com/developers/docs/resources/guild#guild-member-object][Member object in Discord documentation]].\\
 Member functions are covered in [[file:functions.org][functions]].
@@ -238,7 +238,7 @@ This is available and part of the dot only when the reaction trigger type is bei
 |-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------|
 | Method                | Description                                                                                                                                    |
 |-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------|
-| .User.AvatarURL "256" | Gives the URL for user's avatar, argument "256" is the size of the picture and can increase/decrease twofold (e.g. 512, 1024 or 128, 64 etc.). |
+| .User.AvatarURL ("256") | Gives the URL for user's avatar, the optional argument "256" is the size of the picture and can increase/decrease twofold (e.g. 512, 1024 or 128, 64 etc.), defaultin to "256". |
 
 [[https://discordapp.com/developers/docs/resources/user#user-object][User object in Discord documentation.]]\\
 User functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Functions#user][functions]].
