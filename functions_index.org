@@ -169,6 +169,8 @@ exec
 execAdmin
 execBot
 getAuditLogEntries
+getGuildPreview
+ .IconURL
 hasPrefix
 hasSuffix
 getApplicationCommands
