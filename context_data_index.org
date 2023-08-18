@@ -60,11 +60,13 @@
 .WidgetEnabled
 
 # method for .Guild .Server
+.BannerURL
 .GetChannel
 .GetEmoji
 .GetMemberPermissions
 .GetRole
 .GetVoiveState
+.IconURL
 
 # .Member
 .Avatar
@@ -125,6 +127,7 @@
 
 ## method for .User
 .AvatarURL
+.BannerURL
 
 # Custom Types
 ## method for templates.SDict
