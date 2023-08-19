@@ -75,7 +75,7 @@ Fields documented as accessible on specific structures, like the context user .U
 | .Channel.Mention             | Mentions the channel object.                                                               |              |
 | .Channel.Name                | The name of the channel.                                                                   |              |
 | .Channel.NSFW                | Outputs whether this channel is NSFW or not.                                               |              |
-| .Channel.OwnerID             | ID of the creator of the group DM or thread                                                | \checkmark   |
+| .Channel.OwnerID             | ID of the creator of the group DM or thread                                                |              |
 | .Channel.ParentID            | The ID of the channel's parent (category), returns 0 if none.                              |              |
 | .Channel.PermissionOverwrite | A slice of [[https://discord.com/developers/docs/resources/channel#overwrite-object][permission overwrite]] structures applicable to the channel.                      |              |
 | .Channel.Position            | Channel position from top-down.                                                            |              |
