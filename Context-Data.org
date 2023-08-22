@@ -149,6 +149,7 @@ Channel functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Fu
 | Method                  | Description                                                                                                  | PAGST |
 |-------------------------+--------------------------------------------------------------------------------------------------------------+-------|
 | .Member.AvatarURL ("256") | Gives the URL for member's avatar, optional argument "256" is the size of the picture and increases/decreses twofold; default size is "256". |       |
+| .Member.DisplayName | Returns the member's guild nickname if they have one, otherwise it returns their discord display name. | \checkmark       |
 
 [[https://discordapp.com/developers/docs/resources/guild#guild-member-object][Member object in Discord documentation]].\\
 Member functions are covered in [[file:functions.org][functions]].
