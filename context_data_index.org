@@ -78,8 +78,9 @@
 .TimeoutExpires
 .User
 
-## method for .Member
+## methods for .Member
 .AvatarURL
+.DisplayName
 
 # .Message
 .Attachments
