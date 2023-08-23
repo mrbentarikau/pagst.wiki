@@ -52,6 +52,7 @@ Fields documented as accessible on specific structures, like the context user .U
 | .CCTrigger   | If trigger type has a printable trigger, prints out its name. For example, if trigger type is regex and trigger is set to \A, it would print \A. |            |
 | .DomainRegex | Returns string value of in-built domain-matching regular expression.                                                                             |            |
 | .GuildPrefix | Returns active command prefix for the guild. Has an alias .ServerPrefix                                                                          |            |
+| .IsMessageEdit   | Returns boolean true/false whether if message is edited and edit trigger is enabled.                                                                            |            |
 | .IsPremium   | Returns boolean true/false whether guild is premium of PASTDB or not.                                                                            |            |
 | .LinkRegex   | Returns string value of in-built link-matching regular expression.                                                                               |            |
 | .ModlogID    | Channel's ID where moderation modlog is sent.                                                                                                    | \checkmark |
