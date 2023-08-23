@@ -11,6 +11,7 @@
 .CmdArgs
 .DomainRegex
 .GuildPrefix
+.IsMessageEdit
 .IsPremium
 .LinkRegex
 .ModlogID
