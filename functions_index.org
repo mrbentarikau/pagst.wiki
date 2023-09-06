@@ -139,6 +139,8 @@ getAllMessageReactions
 getMessage
 lastMessages
 pinMessage
+publishMessage
+publishResponse
 sendDM
 sendMessage
 sendMessageNoEscape
