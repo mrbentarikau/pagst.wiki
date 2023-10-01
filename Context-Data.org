@@ -295,7 +295,7 @@ Comparison operators always require the same type: i.e comparing ~1.23~ and ~1~ 
 [[#table-of-contents][back to TOC]]
 
 ** Range
-~range~ iterates over element values in variety of data structures in pipeline - slices/arrays, maps or channels. The dot ~.~ is set to successive elements of those data structures and output will follow execution. If the value of pipeline has zero length, nothing is output or if an ~{{else}}~ action is used, that section will be executed.\\
+~range~ iterates over element values in variety of data structures in pipeline - integers, slices/arrays, maps or channels. The dot ~.~ is set to successive elements of those data structures and output will follow execution. If the value of pipeline has zero length, nothing is output or if an ~{{else}}~ action is used, that section will be executed.\\
 
 To skip execution of a single iteration and jump to the next iteration, the ~continue~ action may be used. Likewise, if one wishes to skip all remaining iterations, the ~break~ action may be used.
 
@@ -306,6 +306,9 @@ Affected dot inside ~range~ is important because methods mentioned above in this
 Like ~if~, ~range~ is concluded with ~{{end}}~ action and declared variable scope inside range extends to that point.
 
 #+BEGIN_SRC go
+{{/* range over an integer */}}
+{{range 2}}{{.}}{{end}}
+{{range $k, $v := toInt64 2}}{{$k}}{{$v}}{{end}}
 {{/* range over a slice */}}
 {{ range $index, $element := cslice "PAGSTDB" "IS COOL!" }}
 {{ $index }} : {{ $element }} {{ end }}
