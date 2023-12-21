@@ -606,6 +606,8 @@ You can just pass a userIDof 0 to make it global (or any other number, but 0 is 
 
 There can be 10 database interactions per CC, out of which dbTop/BottomEntries, dbCount, dbGetPattern, and dbDelMultiple may only be run twice. (50,10 for premium users).
 
+Entries are serialized to postgres via [[https://github.com/msgpack/msgpack/blob/master/spec.md][msgpack]]. Numeric value sizes are presented at their correct sizes, e.g. 8 bytes for int64 instead of 9 bytes as msgpack formats it.
+
 Learning resources covers database [[https://learn.yagpdb.xyz/intermediate/custom-command-database][more in-depth]].
 
 Database functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Functions#database][functions]].
