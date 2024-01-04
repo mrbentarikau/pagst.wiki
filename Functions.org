@@ -186,7 +186,7 @@ Shift operators implement arithmetic shifts if the left operand is a signed inte
 | ~editNickname~ "newNick"                    | Edits triggering user's nickname, argument has to be of type string. PAGSTDB's highest role has to be above the highest role of the member. |            |
 | ~hasPermissions~ arg                        | Returns true/false on whether triggering user has the permission bit /int64/.                                                               |            |
 | ~getBotCount~                               | Returns /int/ count of members who are as .User.Bot.                                                                                        | \checkmark |
-| ~getMember~ mention\slash{}userID           | Function returns Member object. ~{{(getMember .User.ID).JoinedAt}}~ is the same as ~{{.Member.JoinedAt}}~.                                  |            |
+| ~getMember~ (mention\slash{}userID)           | Function returns Member object, defaults to executing user. ~{{(getMember .User.ID).JoinedAt}}~ is the same as ~{{.Member.JoinedAt}}~.                                  |            |
 | ~getMemberTimezone~ (userID)                | Returns /*time.Location/ for triggering or targeted (from argument) member's timezone if ~setz~ was used, otherwise UTC.                    | \checkmark |
 | ~getUserCount~                            | Returns /int/ count of members who are not .User.Bot.                                                                                       | \checkmark |
 | ~onlineCount~                               | Returns the count of online users/members on current server.                                                                                |            |
@@ -485,7 +485,7 @@ Discord Timestamp Styles referenced [[https://discord.com/developers/docs/refere
 | ~currentUserAgeHuman~         | The account age of the current user in more human readable format.                                                                             |            |
 | ~currentUserAgeMinutes~       | The account age of the current user in minutes.                                                                                                |            |
 | ~currentUserCreated~          | Returns value of type /time.Time/ and shows when the current user was created.                                                                 |            |
-| ~getUser~ userID                    | Returns user object from ID.                                                                                                                   | \checkmark |
+| ~getUser~ (userID)                    | Returns user object from ID, defaults to executing user.                                                                                                                   | \checkmark |
 | ~pastNicknames~ userID offset | Same as ~pastUsernames~.                                                                                                                       |            |
 | ~pastUsernames~ userID offset | Returns a slice of type /[ ]*logs.CCNameChange/ having fields .Name and .Time of previous 15 usernames and skips ~offset~ number in that list. |            |
 | ~userArg~ mention/userID      | Function that can be used to retrieve .User object from a mention or userID. ~userArg~ has no call limits. call-limits.                        | \checkmark |
