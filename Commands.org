@@ -1,5 +1,7 @@
 #+title: Commands
-Paginated commands responses can be auto-deleted...
+[[https://docs.yagpdb.xyz/commands/all-commands][All commands]]
+
+Paginated command responses can be auto-deleted...
 
 * modified
 #+BEGIN_SRC
@@ -40,5 +42,6 @@ openweathermap
 owldictionary
 quack
 removespecialserver (botOwner)
+themoviedb
 wolframalpha
 #+END_SRC
