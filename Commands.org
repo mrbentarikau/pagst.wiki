@@ -14,6 +14,7 @@ giverep/takerep/rep
 help
 inspire
 listroles
+poll
 remindme
 replog
 topic
