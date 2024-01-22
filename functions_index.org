@@ -1,6 +1,10 @@
 #+title: Functions Index
 #+begin_src
 # Channel
+addThreadMember
+deleteThread
+createMessageThread
+createThread
 editChannelName
 editChannelTopic
 getChannel
@@ -10,6 +14,7 @@ getPinCount
 getThread
 getThreadsAllActive
 getThreadsArchived
+removeThreadMember
 
 # Database
 dbBottomEntries
