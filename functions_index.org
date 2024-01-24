@@ -3,7 +3,6 @@
 # Channel
 addThreadMember
 deleteThread
-createMessageThread
 createThread
 editChannelName
 editChannelTopic
