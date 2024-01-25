@@ -2,8 +2,10 @@
 #+begin_src
 # Channel
 addThreadMember
-deleteThread
+createForumPost
 createThread
+deleteForumPost
+deleteThread
 editChannelName
 editChannelTopic
 getChannel
