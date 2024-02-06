@@ -8,9 +8,11 @@ deleteForumPost
 deleteThread
 editChannelName
 editChannelTopic
+editThread
 getChannel
 getChannelPins
 getChannelOrThread
+getGuildChannel
 getPinCount
 getThread
 getThreadsAllActive
