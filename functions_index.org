@@ -243,7 +243,10 @@ printf
 println
 reFind
 reFindAll
+reFindAllIndex
 reFindAllSubmatches
+reFindAllSubmatchesIndex
+reFindIndex
 reQuoteMeta
 reReplace
 reSplit
