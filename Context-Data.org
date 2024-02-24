@@ -42,47 +42,47 @@
 Context data refers to information accessible via the dot, ~{{ . }}~. The accessible data ranges from useful constants to information regarding the environment in which the custom command was executed, such as the user that ran it, the channel it was ran in, and so on.
 Fields documented as accessible on specific structures, like the context user .User, are usable on all values that share the same type. That is, given a user $user, $user.ID is a valid construction that yields the ID of the user. Similarly, provided a channel $channel, $channel.Name gives the name of the channel.
 
-|--------------+--------------------------------------------------------------------------------------------------------------------------------------------------+------------|
-| Field        | Description                                                                                                                                      | PAGST      |
-|--------------+--------------------------------------------------------------------------------------------------------------------------------------------------+------------|
-| .BotUser     | Gives bot's user object.                                                                                                                         |            |
-| .CCID        | The ID of currently executing custom command in type of /int64/.                                                                                 |            |
-| .CCNote      | The optional description on what CC does.                                                                                                        | \checkmark |
-| .CCRunCount  | Shows run count of triggered custom command, although this is not going to be 100% accurate as it's cached up to 30 minutes.                     |            |
-| .CCTrigger   | If trigger type has a printable trigger, prints out its name. For example, if trigger type is regex and trigger is set to \A, it would print \A. |            |
-| .DomainRegex | Returns string value of in-built domain-matching regular expression.                                                                             |            |
-| .GuildPrefix | Returns active command prefix for the guild. Has an alias .ServerPrefix                                                                          |            |
-| .IsMessageEdit   | Returns boolean true/false if message is edited and edit trigger is enabled.                                                                            |            |
-| .IsPremium   | Returns boolean true/false whether guild is premium of PASTDB or not.                                                                            |            |
-| .LinkRegex   | Returns string value of in-built link-matching regular expression.                                                                               |            |
-| .ModlogID    | Channel's ID where moderation modlog is sent.                                                                                                    | \checkmark |
-| .Permissions | Returns all mapped-out permission bits available for Discord in their bitshifted decimal values.                                                 |            |
-| .ReportlogID | Channel's ID where moderation reports are sent.                                                                                                  | \checkmark |
-| .ThanksRegex | Returns string value of in-built thanks-matching regex.                                                                                          | \checkmark |
+|--------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Field        | Description                                                                                                                                      | 
+|--------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| .BotUser     | Gives bot's user object.                                                                                                                         |
+| .CCID        | The ID of currently executing custom command in type of /int64/.                                                                                 |
+| .CCNote      | The optional description on what CC does.                                                                                                        | 
+| .CCRunCount  | Shows run count of triggered custom command, although this is not going to be 100% accurate as it's cached up to 30 minutes.                     |
+| .CCTrigger   | If trigger type has a printable trigger, prints out its name. For example, if trigger type is regex and trigger is set to \A, it would print \A. |            
+| .DomainRegex | Returns string value of in-built domain-matching regular expression.                                                                             |
+| .GuildPrefix | Returns active command prefix for the guild. Has an alias .ServerPrefix                                                                          |
+| .IsMessageEdit   | Returns boolean true/false if message is edited and edit trigger is enabled.                                                                            |
+| .IsPremium   | Returns boolean true/false whether guild is premium of PASTDB or not.                                                                            |
+| .LinkRegex   | Returns string value of in-built link-matching regular expression.                                                                               |
+| .ModlogID    | Channel's ID where moderation modlog is sent.                                                                                                    |
+| .Permissions | Returns all mapped-out permission bits available for Discord in their bitshifted decimal values.                                                 |
+| .ReportlogID | Channel's ID where moderation reports are sent.                                                                                                  |
+| .ThanksRegex | Returns string value of in-built thanks-matching regex.                                                                                          |
 
 ** Channel
 :PROPERTIES:
 :CUSTOM_ID: channel
 :END:
 
-|------------------------------+--------------------------------------------------------------------------------------------+--------------|
-| Field                        | Description                                                                                | PAGST        |
-|------------------------------+--------------------------------------------------------------------------------------------+--------------|
-| .Channel.Bitrate             | Bitrate used; only set on voice channels.                                                  |              |
-| .Channel.GuildID             | Guild ID of the channel.                                                                   |              |
-| .Channel.ID                  | The ID of the channel.                                                                     |              |
-| .Channel.IsPrivate           | Whether the channel is private.                                                            |              |
-| .Channel.IsThread            | Whether the channel is a thread.                                                           |              |
-| .Channel.Mention             | Mentions the channel object.                                                               |              |
-| .Channel.Name                | The name of the channel.                                                                   |              |
-| .Channel.NSFW                | Outputs whether this channel is NSFW or not.                                               |              |
-| .Channel.OwnerID             | ID of the creator of the group DM or thread                                                |              |
-| .Channel.ParentID            | The ID of the channel's parent (category), returns 0 if none.                              |              |
-| .Channel.PermissionOverwrite | A slice of [[https://discord.com/developers/docs/resources/channel#overwrite-object][permission overwrite]] structures applicable to the channel.                      |              |
-| .Channel.Position            | Channel position from top-down.                                                            |              |
-| .Channel.RateLimitPerUser    | Returns the amount of seconds a user has to wait before sending another message (0-21600). | \checkmark   |
-| .Channel.Topic               | The topic of the channel.                                                                  |              |
-| .Channel.Type                | The type of the channel.                                                                   |              |
+|------------------------------+----------------------------------------------------------------------------------------------------------|
+| Field                        | Description                                                                                 |
+|------------------------------+----------------------------------------------------------------------------------------------------------|
+| .Channel.Bitrate             | Bitrate used; only set on voice channels.                                                                |
+| .Channel.GuildID             | Guild ID of the channel.                                                                                 |
+| .Channel.ID                  | The ID of the channel.                                                                                   |
+| .Channel.IsPrivate           | Whether the channel is private.                                                                          |
+| .Channel.IsThread            | Whether the channel is a thread.                                                                         |
+| .Channel.Mention             | Mentions the channel object.                                                                             |
+| .Channel.Name                | The name of the channel.                                                                                 |
+| .Channel.NSFW                | Outputs whether this channel is NSFW or not.                                                             |
+| .Channel.OwnerID             | ID of the creator of the group DM or thread                                                              |
+| .Channel.ParentID            | The ID of the channel's parent (category), returns 0 if none.                                            |
+| .Channel.PermissionOverwrite | A slice of [[https://discord.com/developers/docs/resources/channel#overwrite-object][permission overwrite]] structures applicable to the channel.                      |
+| .Channel.Position            | Channel position from top-down.                                                                          |
+| .Channel.RateLimitPerUser    | Returns the amount of seconds a user has to wait before sending another message (0-21600). |
+| .Channel.Topic               | The topic of the channel.                                                                                |
+| .Channel.Type                | The type of the channel.                                                                                 |
 
 [[https://discordapp.com/developers/docs/resources/channel#channel-object][Channel object in Discord documentation]].\\
 Channel functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Functions#channel][functions]].
@@ -91,31 +91,31 @@ Channel functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Fu
 ** Guild/Server
 
 |------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------|
-| Field                              | Description                                                                                                                                                                                 | PAGST      |
-|------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------|
-| .Guild.AfkChannelID                | Outputs the AFK channel ID.                                                                                                                                                                 |            |
-| .Guild.AfkTimeout                  | Outputs the time when a user gets moved into the AFK channel while not being active.                                                                                                        |            |
-| .Guild.Channels                    | Outputs a slice of channels in the guild with type /[]dstate.ChannelState./                                                                                                                 |            |
-| .Guild.DefaultMessageNotifications | Outputs the default message notification setting for the guild.                                                                                                                             |            |
-| .Guild.Emojis                      | Outputs a list of emojis in the guild with type /discordgo.Emoji/.                                                                                                                          |            |
-| .Guild.ExplicitContentFilter       | Outputs the explicit content filter level for the guild.                                                                                                                                    |            |
-| .Guild.Features                    | The list of enabled guild features of type /[]string/.                                                                                                                                      |            |
-| .Guild.Icon                        | Outputs the [[https://discordapp.com/developers/docs/reference#image-formatting][icon hash]] ID of the guild's icon. Setting full icon URL is explained [[https://discord.com/developers/docs/reference#image-formatting][here]].                                                                                                      |            |
-| .Guild.ID                          | Outputs the ID of the guild.                                                                                                                                                                |            |
-| .Guild.MemberCount                 | Outputs the number of users on a guild.                                                                                                                                                     |            |
-| .Guild.MfaLevel                    | Required [[https://discordapp.com/developers/docs/resources/guild#guild-object-mfa-level][MFA level]] for the guild. If enabled, members with moderation powers will be required to have 2-factor authentication enabled in order to exercise moderation powers.               |            |
-| .Guild.Name                        | Outputs the name of the guild.                                                                                                                                                              |            |
-| .Guild.OwnerID                     | Outputs the ID of the owner.                                                                                                                                                                |            |
-| .Guild.PreferredLocale             | The preferred locale of a guild with the "PUBLIC" feature; used in server discovery and notices from Discord; defaults to "en-US".                                                          |            |
-| .Guild.Prefix                      | Command prefix guild uses, also as .GuildPrefix/.ServerPrefix.                                                                                                                              | \checkmark |
-| .Guild.Roles                       | Outputs all roles and indexing them gives more information about the role. For example ~{{len .Guild.Roles}}~ gives you how many roles are in that guild. Role struct has [[https://discordapp.com/developers/docs/topics/permissions#role-object][following fields]]. |            |
-| .Guild.Splash                      | Outputs the [[https://discordapp.com/developers/docs/reference#image-formatting][splash hash]] ID of the guild's splash.                                                                                                                                           |            |
-| .Guild.SystemChannelID             | The id of the channel where guild notices such as welcome messages and boost events are posted.                                                                                             |            |
-| .Guild.Threads                     | Returns all active threads and their partial data in the guild as a slice of type /[]dstate.ChannelState/.                                                                                  |            |
-| .Guild.VerificationLevel           | Outputs the required verification level for the guild.                                                                                                                                      |            |
-| .Guild.VoiceStates                 | Outputs a /slice/ of [[https://discord.com/developers/docs/resources/voice#voice-state-object][voice states]] (users connected to VCs) with type /[]discordgo.VoiceState/.                                                                                              |            |
-| .Guild.WidgetChannelID             | Outputs the channel ID for the server widget.                                                                                                                                               |            |
-| .Guild.WidgetEnabled               | Outputs whether or not the server widget is enabled.                                                                                                                                        |            |
+| Field                              | Description                                                                                                                                                                                       |
+|------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| .Guild.AfkChannelID                | Outputs the AFK channel ID.                                                                                                                                                                             |
+| .Guild.AfkTimeout                  | Outputs the time when a user gets moved into the AFK channel while not being active.                                                                                                                    |
+| .Guild.Channels                    | Outputs a slice of channels in the guild with type /[]dstate.ChannelState./                                                                                                                             |
+| .Guild.DefaultMessageNotifications | Outputs the default message notification setting for the guild.                                                                                                                                         |
+| .Guild.Emojis                      | Outputs a list of emojis in the guild with type /discordgo.Emoji/.                                                                                                                                      |
+| .Guild.ExplicitContentFilter       | Outputs the explicit content filter level for the guild.                                                                                                                                                |
+| .Guild.Features                    | The list of enabled guild features of type /[]string/.                                                                                                                                                  |
+| .Guild.Icon                        | Outputs the [[https://discordapp.com/developers/docs/reference#image-formatting][icon hash]] ID of the guild's icon. Setting full icon URL is explained [[https://discord.com/developers/docs/reference#image-formatting][here]].                                                                                                                  |
+| .Guild.ID                          | Outputs the ID of the guild.                                                                                                                                                                            |
+| .Guild.MemberCount                 | Outputs the number of users on a guild.                                                                                                                                                                 |
+| .Guild.MfaLevel                    | Required [[https://discordapp.com/developers/docs/resources/guild#guild-object-mfa-level][MFA level]] for the guild. If enabled, members with moderation powers will be required to have 2-factor authentication enabled in order to exercise moderation powers.                           |
+| .Guild.Name                        | Outputs the name of the guild.                                                                                                                                                                          |
+| .Guild.OwnerID                     | Outputs the ID of the owner.                                                                                                                                                                            |
+| .Guild.PreferredLocale             | The preferred locale of a guild with the "PUBLIC" feature; used in server discovery and notices from Discord; defaults to "en-US".                                                                      |
+| .Guild.Prefix                      | Command prefix guild uses, also as .GuildPrefix/.ServerPrefix.                                                                                                                              |
+| .Guild.Roles                       | Outputs all roles and indexing them gives more information about the role. For example ~{{len .Guild.Roles}}~ gives you how many roles are in that guild. Role struct has [[https://discordapp.com/developers/docs/topics/permissions#role-object][following fields]].             |
+| .Guild.Splash                      | Outputs the [[https://discordapp.com/developers/docs/reference#image-formatting][splash hash]] ID of the guild's splash.                                                                                                                                           |            
+| .Guild.SystemChannelID             | The id of the channel where guild notices such as welcome messages and boost events are posted.                                                                                                         |
+| .Guild.Threads                     | Returns all active threads and their partial data in the guild as a slice of type /[]dstate.ChannelState/.                                                                                              |
+| .Guild.VerificationLevel           | Outputs the required verification level for the guild.                                                                                                                                                  |
+| .Guild.VoiceStates                 | Outputs a /slice/ of [[https://discord.com/developers/docs/resources/voice#voice-state-object][voice states]] (users connected to VCs) with type /[]discordgo.VoiceState/.                                                                                                          |
+| .Guild.WidgetChannelID             | Outputs the channel ID for the server widget.                                                                                                                                                           |
+| .Guild.WidgetEnabled               | Outputs whether or not the server widget is enabled.                                                                                                                                                    |
 
 
 |-------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -133,24 +133,24 @@ Channel functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Fu
 
 ** Member
 
-|--------------------------+------------------------------------------------------------------------------------------------------------------------+------------|
-| Field                    | Description                                                                                                            | PAGST      |
-|--------------------------+------------------------------------------------------------------------------------------------------------------------+------------|
-| .Member.Avatar           | Member's avatar hash, if it is custom per server, then custom avatar hash.                                             |            |
-| .Member.GuildID          | The guild ID on which the member exists.                                                                               |            |
-| .Member.JoinedAt         | When member joined the guild/server of type /discordgo.Timestamp/. Method .Parse will convert this to type /time.Time/ |            |
-| .Member.Nick             | The nickname for this member.                                                                                          |            |
-| .Member.Pending          | Returns /bool/ true\slash{}false whether user is pending behind Discord's screening process.                           |            |
-| .Member.Roles            | A /slice/ of role IDs that the member has.                                                                             |            |
-| .Member.TimeoutExpiresAt | Returns /time.Time/ when member's time out expires. Time in the past or nil is if the user is not timed out.           |            |
-| .Member.User             | Underlying user object on which the member is based on.                                                                |            |
+|--------------------------+------------------------------------------------------------------------------------------------------------------------------------|
+| Field                    | Description                                                                                                                  |
+|--------------------------+------------------------------------------------------------------------------------------------------------------------------------|
+| .Member.Avatar           | Member's avatar hash, if it is custom per server, then custom avatar hash.                                                         |
+| .Member.GuildID          | The guild ID on which the member exists.                                                                                           |
+| .Member.JoinedAt         | When member joined the guild/server of type /discordgo.Timestamp/. Method .Parse will convert this to type /time.Time/             |
+| .Member.Nick             | The nickname for this member.                                                                                                      |
+| .Member.Pending          | Returns /bool/ true\slash{}false whether user is pending behind Discord's screening process.                                       |
+| .Member.Roles            | A /slice/ of role IDs that the member has.                                                                                         |
+| .Member.TimeoutExpiresAt | Returns /time.Time/ when member's time out expires. Time in the past or nil is if the user is not timed out.                       |
+| .Member.User             | Underlying user object on which the member is based on.                                                                            |
 
 
-|-------------------------+--------------------------------------------------------------------------------------------------------------+-------|
-| Method                  | Description                                                                                                  | PAGST |
-|-------------------------+--------------------------------------------------------------------------------------------------------------+-------|
-| .Member.AvatarURL ("256") | Gives the URL for member's avatar, optional argument "256" is the size of the picture and increases/decreses twofold; default size is "256". |       |
-| .Member.DisplayName | Returns the member's guild nickname if they have one, otherwise it returns their discord display name. | \checkmark       |
+|-------------------------+---------------------------------------------------------------------------------------------------------------------|
+| Method                  | Description                                                                                                  |
+|-------------------------+---------------------------------------------------------------------------------------------------------------------|
+| .Member.AvatarURL ("256") | Gives the URL for member's avatar, optional argument "256" is the size of the picture and increases/decreses twofold; default size is "256".        |
+| .Member.DisplayName | Returns the member's guild nickname if they have one, otherwise it returns their discord display name.        |
 
 [[https://discordapp.com/developers/docs/resources/guild#guild-member-object][Member object in Discord documentation]].\\
 Member functions are covered in [[file:functions.org][functions]].
@@ -158,33 +158,33 @@ Member functions are covered in [[file:functions.org][functions]].
 [[#table-of-contents][back to TOC]]
 ** Message
 
-|--------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------|
-| Field                                | Description                                                                                                                                                     | PAGST        |
-|--------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------|
-| .Message.Attachments                 | Attachments of this message (/slice/ of attachment objects).                                                                                                    |              |
-| .Message.Author                      | Author of the message ([[#user][User object]]).                                                                                                                            |              |
-| .Message.ChannelID                   | Channel's ID this message is in.                                                                                                                                |              |
-| .Message.Content                     | Text content on this message.                                                                                                                                   |              |
-| .Message.ContentWithMentionsReplaced | .ContentWithMentionsReplaced will replace all <@ID> mentions with the username of the mention.                                                                  |              |
-| .Message.EditedTimestamp             | The time at which the last edit of the message occurred, if it has been edited. As with .Message.Timestamp, it is of type /discordgo.Timestamp/.                |              |
-| .Message.Embeds                      | Embeds of this message (slice of embed objects).                                                                                                                |              |
-| .Message.GuildID                     | Guild ID in which the message is.                                                                                                                               |              |
-| .Message.ID                          | ID of the message.                                                                                                                                              |              |
-| .Message.Interaction                 | Returns message [[https://discord.com/developers/docs/interactions/receiving-and-responding#message-interaction-object][interaction object]].                                                                                                                             |              |
-| .Message.Link                        | Discord link to the message.                                                                                                                                    |              |
-| .Message.Member                      | [[#member][Member object]].                                                                                                                                                  |              |
-| .Message.MentionEveryone             | Whether the message mentions everyone, returns /bool/ true\slash{}false.                                                                                        |              |
-| .Message.MentionRoles                | The roles mentioned in the message, returned as a slice of type /discordgo.IDSlice/.                                                                            |              |
-| .Message.Mentions                    | Users this message mentions, returned as a slice of type /[]*discordgo.User/.                                                                                   |              |
-| .Message.MessageReference            | DiscordGo's version for referenced message, acts like .ReferencedMessage without erroring out.                                                                  | \checkmark{} |
-| .Message.Pinned                      | Whether this message is pinned.returns /bool/ true\slash{}false.                                                                                                |              |
-| .Message.Reactions                   | Reactions on this message, returned as a slice of type []*discordgo.MessageReactions.                                                                           |              |
-| .Message.ReferencedMessage           | Message object associated by message_reference, like a message that was replied to.                                                                             |              |
-| .Message.Stickers                    | Slice of Discord stickers.                                                                                                                                      | \checkmark{} |
-| .Message.Timestamp                   | Timestamp of the message in type /discordgo.Timestamp/ (use ~.Message.Timestamp.Parse~ to get type /time.Time/ and .Parse.String method returns type /string/). |              |
-| .Message.TTS                         | Whether the message is text-to-speech. *                                                                                                                        |              |
-| .Message.Type                        | The [[https://discordapp.com/developers/docs/resources/channel#message-object-message-types][type]] of the message.                                                                                                                                        |              |
-| .Message.WebhookID                   | If the message is generated by a webhook, this is the webhook's id                                                                                              |              |
+|--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Field                                | Description                                                                                                                                                             |
+|--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| .Message.Attachments                 | Attachments of this message (/slice/ of attachment objects).                                                                                                                  |
+| .Message.Author                      | Author of the message ([[#user][User object]]).                                                                                                                                          |
+| .Message.ChannelID                   | Channel's ID this message is in.                                                                                                                                              |
+| .Message.Content                     | Text content on this message.                                                                                                                                                 |
+| .Message.ContentWithMentionsReplaced | .ContentWithMentionsReplaced will replace all <@ID> mentions with the username of the mention.                                                                                |
+| .Message.EditedTimestamp             | The time at which the last edit of the message occurred, if it has been edited. As with .Message.Timestamp, it is of type /discordgo.Timestamp/.                              |
+| .Message.Embeds                      | Embeds of this message (slice of embed objects).                                                                                                                              |
+| .Message.GuildID                     | Guild ID in which the message is.                                                                                                                                             |
+| .Message.ID                          | ID of the message.                                                                                                                                                            |
+| .Message.Interaction                 | Returns message [[https://discord.com/developers/docs/interactions/receiving-and-responding#message-interaction-object][interaction object]].                                                                                                                                           |
+| .Message.Link                        | Discord link to the message.                                                                                                                                                  |
+| .Message.Member                      | [[#member][Member object]].                                                                                                                                                                |
+| .Message.MentionEveryone             | Whether the message mentions everyone, returns /bool/ true\slash{}false.                                                                                                      |
+| .Message.MentionRoles                | The roles mentioned in the message, returned as a slice of type /discordgo.IDSlice/.                                                                                          |
+| .Message.Mentions                    | Users this message mentions, returned as a slice of type /[]*discordgo.User/.                                                                                                 |
+| .Message.MessageReference            | DiscordGo's version for referenced message, acts like .ReferencedMessage without erroring out.                                                                   |
+| .Message.Pinned                      | Whether this message is pinned.returns /bool/ true\slash{}false.                                                                                                              |
+| .Message.Reactions                   | Reactions on this message, returned as a slice of type []*discordgo.MessageReactions.                                                                                         |
+| .Message.ReferencedMessage           | Message object associated by message_reference, like a message that was replied to.                                                                                           |
+| .Message.Stickers                    | Slice of Discord stickers.                                                                                                                                       |
+| .Message.Timestamp                   | Timestamp of the message in type /discordgo.Timestamp/ (use ~.Message.Timestamp.Parse~ to get type /time.Time/ and .Parse.String method returns type /string/).               |
+| .Message.TTS                         | Whether the message is text-to-speech. *                                                                                                                                      |
+| .Message.Type                        | The [[https://discordapp.com/developers/docs/resources/channel#message-object-message-types][type]] of the message.                                                                                                                                                      |
+| .Message.WebhookID                   | If the message is generated by a webhook, this is the webhook's id                                                                                                            |
 
 
 |--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -238,10 +238,10 @@ This is available and part of the dot only when the reaction trigger type is bei
 
 
 |-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------|
-| Method                | Description                                                                                                                                    | PAGST | 
-|-----------------------+------------------------------------------------------------------------------------------------------------------------------------------------|---|
-| .User.AvatarURL ("256") | Gives the URL for user's avatar, the optional argument "256" is the size of the picture and can increase/decrease twofold (e.g. 512, 1024 or 128, 64 etc.), defaulting to "256". | |
-| .User.BannerURL ("256") | Gives the URL for user's profile banner, the optional argument "256" is the size of the picture and can increase/decrease twofold (e.g. 512, 1024 or 128, 64 etc.), defaulting to "256". | \checkmark |
+| Method                | Description                                                                                                                                     | 
+|-----------------------+---------------------------------------------------------------------------------------------------------------------------------------------------|
+| .User.AvatarURL ("256") | Gives the URL for user's avatar, the optional argument "256" is the size of the picture and can increase/decrease twofold (e.g. 512, 1024 or 128, 64 etc.), defaulting to "256".  |
+| .User.BannerURL ("256") | Gives the URL for user's profile banner, the optional argument "256" is the size of the picture and can increase/decrease twofold (e.g. 512, 1024 or 128, 64 etc.), defaulting to "256".  |
 
 
 [[https://discordapp.com/developers/docs/resources/user#user-object][User object in Discord documentation.]]\\
@@ -563,15 +563,15 @@ Previously, when saving values from ~cslice~, ~sdict~, and ~dict~ functions into
 | ~cslice~ value1 value2 ...  | Function creates a slice of type /templates.Slice/ that can be used elsewhere (as an argument for ~cembed~ and ~sdict~ for example). Example: ~cslice 1 "2" (dict "three" 3) 4.5~ returns ~[1 2 map[three:3] 4.5]~, having length of 4 and index positions from 0 to 3. Notice that thanks to type /interface{}/ value, /templates.Slice/ elements' inherent type does not change. |
 
 
-|--------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------|
-| Mehtod                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | PAGST        |
-|--------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------|
-| .Append arg              | Creates a new /cslice/ having given argument appended fully by its type to current value. Has max size of 10 000 length.                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |              |
-| .AppendSlice arg         | Creates a new /cslice/ from argument of type /slice/ appended\slash{}joined with current value. Has max size of 10 000 length.                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |              |
-| .Del int                 | Deletes value from slice at given position.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | \checkmark{} |
-| .Set int value           | Changes\slash{}sets given /int/ argument as index position of current /cslice/ to new value. Note that .Set can only set indexes which already exist in the slice.                                                                                                                                                                                                                                                                                                                                                                                                                               |              |
-| .String                  | Stringer method for slices with string values                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | \checkmark   |
-| .StringSlice strict-flag | Compares /slice/ contents - are they of type /string/, based on the strict-flag which is /bool/ and is by default ~false~. Under these circumstances if the element is a /string/ then those elements will be included as a part of the /[]string/ slice and rest simply ignored. Also /time.Time/ elements - their default string notation will be included. If none are /string/ an empty /[]string/ slice is returned. If strict-flag is set to ~true~ it will return /[]string/ only if *all* elements are pure /string/, else ~<no value>~ is returned. Example in this section's snippets. |              |
+|--------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Mehtod                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+|--------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| .Append arg              | Creates a new /cslice/ having given argument appended fully by its type to current value. Has max size of 10 000 length.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| .AppendSlice arg         | Creates a new /cslice/ from argument of type /slice/ appended\slash{}joined with current value. Has max size of 10 000 length.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| .Del int                 | Deletes value from slice at given position.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| .Set int value           | Changes\slash{}sets given /int/ argument as index position of current /cslice/ to new value. Note that .Set can only set indexes which already exist in the slice.                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| .String                  | Stringer method for slices with string values                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| .StringSlice strict-flag | Compares /slice/ contents - are they of type /string/, based on the strict-flag which is /bool/ and is by default ~false~. Under these circumstances if the element is a /string/ then those elements will be included as a part of the /[]string/ slice and rest simply ignored. Also /time.Time/ elements - their default string notation will be included. If none are /string/ an empty /[]string/ slice is returned. If strict-flag is set to ~true~ it will return /[]string/ only if *all* elements are pure /string/, else ~<no value>~ is returned. Example in this section's snippets. |              
 
 *** This section's snippets:
 To demonstrate .StringSlice ~{{(cslice currentTime.Month 42 "PAGSTDB").StringSlice}}~ will return a slice ~[February PAGSTDB]~. If the flag would have been set to ~true~ - ~{{...).StringSlice true}}~, all elements in that slice were not strings and ~<no value>~ is returned.
@@ -613,21 +613,21 @@ Learning resources covers database [[https://learn.yagpdb.xyz/intermediate/custo
 Database functions are covered in [[https://github.com/mrbentarikau/pagst/wiki/Functions#database][functions]].
 ** DBEntry
 
-|------------+---------------------------------------------------------------------------------------------------------------------------+--------------|
-| Field      | Description                                                                                                               | PAGST        |
-|------------+---------------------------------------------------------------------------------------------------------------------------+--------------|
-| .ID        | ID of the entry.                                                                                                          |              |
-| .GuildID   | ID of the server.                                                                                                         |              |
-| .UserID    | Value of ~userID~ argument or ID of the user if for example ~.User.ID~ was used for ~dbSet.~                              |              |
-| .User      | User object of type /discordgo.User/ having only ~.ID~ field, .Mention is still usable with correct ~userID~ field entry. |              |
-| .CreatedAt | When this entry was created.                                                                                              |              |
-| .UpdatedAt | When this entry was last updated.                                                                                         |              |
-| .ExpiresAt | When entry will expire.                                                                                                   |              |
-| .Key       | The key of the entry.                                                                                                     |              |
-| .Value     | The value of the entry.                                                                                                   |              |
-| .ValueNum | The /float64/ value from numeric field.| \checkmark |
-| .ValueRaw | The value from raw dbEntry which can be of any type. | \checkmark |
-| .ValueSize | Returns the entry's value size in bytes.                                                                                  | \checkmark{} |
+|------------+-----------------------------------------------------------------------------------------------------------------------------------------|
+| Field      | Description                                                                                                                       |
+|------------+-----------------------------------------------------------------------------------------------------------------------------------------|
+| .ID        | ID of the entry.                                                                                                                        |
+| .GuildID   | ID of the server.                                                                                                                       |
+| .UserID    | Value of ~userID~ argument or ID of the user if for example ~.User.ID~ was used for ~dbSet.~                                            |
+| .User      | User object of type /discordgo.User/ having only ~.ID~ field, .Mention is still usable with correct ~userID~ field entry.               |
+| .CreatedAt | When this entry was created.                                                                                                            |
+| .UpdatedAt | When this entry was last updated.                                                                                                       |
+| .ExpiresAt | When entry will expire.                                                                                                                 |
+| .Key       | The key of the entry.                                                                                                                   |
+| .Value     | The value of the entry.                                                                                                                 |
+| .ValueNum | The /float64/ value from numeric field. |
+| .ValueRaw | The value from raw dbEntry which can be of any type.  |
+| .ValueSize | Returns the entry's value size in bytes.                                                                                   |
 [[#table-of-contents][back to TOC]]
 * Tickets
 *NB!*\\
@@ -653,15 +653,15 @@ Ticket functions are limited to 1 call per custom command for both normal and pr
 [[#table-of-contents][back to TOC]]
 * Time
 Time and duration types use Golang's time package library and its methods > https://golang.org/pkg/time/#time and also this although slightly different syntax all applies here > https://gobyexample.com/time.
-|---------------+-------------------------------------------------------------------------------------------------------------+--------------|
-| Field         | Description                                                                                                 | PAGST        |
-|---------------+-------------------------------------------------------------------------------------------------------------+--------------|
-| .DiscordEpoch | Gives you Discord Epoch time in /time.Time/. ~{{.DiscordEpoch.Unix}}~ would return in seconds > 1420070400. |              |
-| .GuildEpoch   | Guild's creation time in /time.Time/.                                                                       | \checkmark{} |
-| .TimeHour     | Variable of /time.Duration/ type and returns 1 hour > ~1h0m0s~.                                             |              |
-| .TimeMinute   | Variable of /time.Duration/ type and returns 1 minute > ~1m0s~.                                             |              |
-| .TimeSecond   | Variable of /time.Duration/ type and returns 1 second > ~1s~.                                               |              |
-| .UnixEpoch    | Gives you Unix Epoch time in /time.Time/.                                                                   |              |
+|---------------+--------------------------------------------------------------------------------------------------------------|
+| Field         | Description                                                                                                  |
+|---------------+--------------------------------------------------------------------------------------------------------------|
+| .DiscordEpoch | Gives you Discord Epoch time in /time.Time/. ~{{.DiscordEpoch.Unix}}~ would return in seconds > 1420070400.  |
+| .GuildEpoch   | Guild's creation time in /time.Time/.                                                                        |
+| .TimeHour     | Variable of /time.Duration/ type and returns 1 hour > ~1h0m0s~.                                              |
+| .TimeMinute   | Variable of /time.Duration/ type and returns 1 minute > ~1m0s~.                                              |
+| .TimeSecond   | Variable of /time.Duration/ type and returns 1 second > ~1s~.                                                |
+| .UnixEpoch    | Gives you Unix Epoch time in /time.Time/.                                                                    |
 Time functions are covered [[https://github.com/mrbentarikau/pagst/wiki/Functions#time][here]].
 
 [[#table-of-contents][back to TOC]]
