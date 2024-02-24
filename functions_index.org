@@ -241,15 +241,6 @@ normalizeConfusables
 print
 printf
 println
-reFind
-reFindAll
-reFindAllIndex
-reFindAllSubmatches
-reFindAllSubmatchesIndex
-reFindIndex
-reQuoteMeta
-reReplace
-reSplit
 sanitizeText
 slice
 split
@@ -261,6 +252,17 @@ trimSpace
 upper
 urlescape
 urlunescape
+
+# String related regexp functions
+reFind
+reFindAll
+reFindAllIndex
+reFindAllSubmatches
+reFindAllSubmatchesIndex
+reFindIndex
+reQuoteMeta
+reReplace
+reSplit
 
 # Time
 currentTime
