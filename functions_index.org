@@ -269,7 +269,7 @@ currentTime
 formatTime
 humanizeDurationHours
 humanizeDurationMinutes
-humanizeDurationMinutes
+humanizeDurationSeconds
 humanizeTimeSinceDays
 loadLocation
 newDate
