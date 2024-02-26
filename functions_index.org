@@ -182,7 +182,9 @@ execBot
 getAuditLogEntries
 getGuild
 getGuildPreview
+ .DiscoverySplashURL
  .IconURL
+ .SplashURL
 hasPrefix
 hasSuffix
 getApplicationCommands
