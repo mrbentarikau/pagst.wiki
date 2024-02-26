@@ -180,6 +180,7 @@ exec
 execAdmin
 execBot
 getAuditLogEntries
+getGuild
 getGuildPreview
  .IconURL
 hasPrefix
