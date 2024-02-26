@@ -62,12 +62,14 @@
 
 # method for .Guild .Server
 .BannerURL
+.DiscoverySplashURL
 .GetChannel
 .GetEmoji
 .GetMemberPermissions
 .GetRole
 .GetVoiveState
 .IconURL
+.SplashURL
 
 # .Member
 .Avatar
