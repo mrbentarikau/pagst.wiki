@@ -190,7 +190,7 @@ Shift operators implement arithmetic shifts if the left operand is a signed inte
 |---------------------------------------------+---------------------------------------------|
 | Function                                    | Description                                 |
 |---------------------------------------------+---------------------------------------------|
-| ~getGuildMembers~ (sdict "after" x "limit" x) | Returns guild's members as as slice of type /[]*discordgo.Member/. SDict argument with keys "after" and "limit" is optional, after is userID to count members from - snowflake and its creation date matters, defaulting to /int64/ 0 and "limit" is how many members to return, max 1000 defaulting to 25. |
+| ~getGuildMembers~ (values) | Returns guild's members as as slice of type /[]*discordgo.Member/. Optional ~values~ argument is key, pair system with keys "after", "guildid" (bot admin only) and "limit", after is userID to count members from - snowflake and its creation date matters, defaulting to /int64/ 0 and "limit" is how many members to return, max 1000 defaulting to 25. |
 | ~getTargetPermissionsIn~ memberID channelID | Returns target's permissions in the given channel. |
 | ~editNickname~ "newNick"                    | Edits triggering user's nickname, argument has to be of type string. PAGSTDB's highest role has to be above the highest role of the member. |
 | ~hasPermissions~ arg                        | Returns true/false on whether triggering user has the permission bit /int64/. |
@@ -334,6 +334,7 @@ There is also .Mention method available for role structs/objects.
 | ~execTemplate~ templateName data                 | Executes the associated template with the given name using the data provided, returning the return value of the template, otherwise nil. ~{{define "cookies"}} {{return (println "people say:" .)}} {{end}} {{execTemplate "cookies" "DZ wants cookies!!!"}}~ returns ~people say: DZ wants cookies!!!~. |
 | ~getAuditLogEntries~                             | Retrieves audit log entries struct. Has optional arguments "userid" /int64/ "before" /int64/ "action_type" /int/ "limit" /int/. |
 | ~getApplicationCommands~                         | Returns a /slice/ of application commands (slash) bot has. |
+| ~getGuild~                         | Returns guild data of type /*dstate.GuildSet/. Bot admin only.  |
 | ~getGuildPreview~ target                         | Returns data of type /*discordgo.GuildPreview/ related to a specific public Discord Guild, even if the bot is not part of that guild. Has a method of ~.IconURL~, optional argument defaulting to size "256". |
 | ~getWarnings~ target                             | Returns a /slice/ of warnings of type /[]*moderation.WarningModel/ given to target which can be its ID or user object. |
 | ~hasPrefix~ string prefix                        | ~hasPrefix~ tests whether the given /string/ begins with prefix and returns /bool/. Example > ~{{hasPrefix "PAGSTDB" "PAG"}}~ returns ~true~. |
@@ -504,7 +505,7 @@ Discord Timestamp Styles referenced [[https://discord.com/developers/docs/refere
 | ~currentUserAgeHuman~         | The account age of the current user in more human readable format. |
 | ~currentUserAgeMinutes~       | The account age of the current user in minutes. |
 | ~currentUserCreated~          | Returns value of type /time.Time/ and shows when the current user was created. |
-| ~getUser~ (userID)            | Returns user object from ID, defaults to executing user. |
+| ~getUser~ (userID)            | Returns user object from ID, defaults to executing user. Bot admin only. |
 | ~pastNicknames~ userID offset | Same as ~pastUsernames~. |
 | ~pastUsernames~ userID offset | Returns a slice of type /[ ]*logs.CCNameChange/ having fields .Name and .Time of previous 15 usernames and skips ~offset~ number in that list. |
 | ~userArg~ mention/userID      | Function that can be used to retrieve .User object from a mention or userID. ~userArg~ has no call limits. call-limits.                         |
