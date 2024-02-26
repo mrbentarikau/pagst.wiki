@@ -334,8 +334,8 @@ There is also .Mention method available for role structs/objects.
 | ~execTemplate~ templateName data                 | Executes the associated template with the given name using the data provided, returning the return value of the template, otherwise nil. ~{{define "cookies"}} {{return (println "people say:" .)}} {{end}} {{execTemplate "cookies" "DZ wants cookies!!!"}}~ returns ~people say: DZ wants cookies!!!~. |
 | ~getAuditLogEntries~                             | Retrieves audit log entries struct. Has optional arguments "userid" /int64/ "before" /int64/ "action_type" /int/ "limit" /int/. |
 | ~getApplicationCommands~                         | Returns a /slice/ of application commands (slash) bot has. |
-| ~getGuild~                         | Returns guild data of type /*dstate.GuildSet/. Bot admin only.  |
-| ~getGuildPreview~ target                         | Returns data of type /*discordgo.GuildPreview/ related to a specific public Discord Guild, even if the bot is not part of that guild. Has a method of ~.IconURL~, optional argument defaulting to size "256". |
+| ~getGuild~ (guildID)                        | Returns guild data of type /*dstate.GuildSet/. Bot admin only. ~guildID~ is optional, defaulting to triggering guild.  |
+| ~getGuildPreview~ (guildID)                         | Returns data of type /*discordgo.GuildPreview/ related to a specific public Discord Guild, even if the bot is not part of that guild. ~guildID~ is optional, defaulting to triggering guild. Has methods ~DiscoverySplashURL~, ~.IconURL~, ~.SplashURL~ all with optional size argument defaulting to "256". |
 | ~getWarnings~ target                             | Returns a /slice/ of warnings of type /[]*moderation.WarningModel/ given to target which can be its ID or user object. |
 | ~hasPrefix~ string prefix                        | ~hasPrefix~ tests whether the given /string/ begins with prefix and returns /bool/. Example > ~{{hasPrefix "PAGSTDB" "PAG"}}~ returns ~true~. |
 | ~hasSuffix~ string suffix                        | ~hasSuffix~ tests whether the given string ends with suffix and returns /bool/. |
