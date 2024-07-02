@@ -2,6 +2,7 @@
 #+begin_src
 # Channel
 addThreadMember
+closeThread
 createForumPost
 createThread
 deleteForumPost
@@ -17,7 +18,10 @@ getPinCount
 getThread
 getThreadsAllActive
 getThreadsArchived
+openThread
+pinForumPost
 removeThreadMember
+unpinForumPost
 
 # Database
 dbBottomEntries
