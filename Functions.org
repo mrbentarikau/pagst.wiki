@@ -36,6 +36,7 @@ The ratelimit for editing a channel is 2 requests per 10 minutes per channel.
 | Function                            | Description                         |
 |-------------------------------------+-------------------------------------|
 | ~addThreadMember~ thread member  | Adds a ~member~ to an existing ~thread~. Does nothing if either thread or user are invalid. userID can either be ID or @ . |
+| ~closeThread~ thread (bool)  | Archives a thread, can be nil, and depending on optional true/false, locks it, if true is set. |
 | ~createForumPost~ forumChannel postTitle content (values) | Creates a new post in ~forumChannel~, with the post title set to ~postTitle~. The ~content~ for post can be either a /string/, /cembed/ or /complexMessage/. Optional ~values~ consist of two dictionary keys "slowmode" in seconds and "tags" /cslice/ with tag names; values can be also as an sdict. Returns /*templates.CtxChannel/ upon success. |
 | ~createThread~ channel name (values) | Creates a new thread in ~channel~ (must be a regular text channel, otherwise returns nil), with the thread title set to ~name~. The optional ~values~ argument consists of key-value pairs: "auto_archive_duration" in minutes, Discord accepts 60, 1440, 4320 and 10080; "invitable" true/false wheter regular users can invite new users to private thread (default: false); "message_id" starts thread referencing that message_id; "private" true/false controls whether the thread is public or private (default: false); "slowmode" sets the timeout in seconds. Threads are set to be archived in parent's channels duration by default and function returns /*templates.CtxChannel/ upon success. |
 | ~deleteForumPost~ post | Deletes existing post in the forum - can be either ID or post's name. If supplied argument is not a valid active post then it is ignored. |
@@ -51,7 +52,10 @@ The ratelimit for editing a channel is 2 requests per 10 minutes per channel.
 | ~getThread~ channel | Returns type /*templates.CtxChannel/ corresponding to [[https://github.com/mrbentarikau/pagst/wiki/Context-Data#channel][channel object]]. |
 | ~getThreadsAllActive~ | Returns all active threads in the server of type /*discordgo.ThreadsList/ with Threads slice, Members slice and HasMore boolean. |
 | ~getThreadsArchived~ channel ...options | Returns all archived threads in the channel of type /*discordgo.ThreadsList/ with Threads slice, Members slice and HasMore boolean. Argument options is optional and needs to be an /sdict/ with possible keys "limit" 2..100 "private" true/false "before" time. |
+| ~openThread~ thread  | Opens a thread, can be ID or nil etc. |
+| ~pinForumPost~ thread  | Pins a thread in a forum. |
 | ~removeThreadMember~ thread member  | Removes a member from an existing thread. Does nothing if either thread or user are invalid. userID can either be ID or @ . |
+| ~unpinForumPost~ thread  | Unpins a thread in a forum. |
 [[#table-of-contents][back to TOC]]
 * Database
 |---------------------------------------------------+---------------------------------------------------|
