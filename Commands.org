@@ -1,5 +1,5 @@
 #+title: Commands
-[[https://docs.yagpdb.xyz/commands/all-commands][All commands]]
+[[https://help.yagpdb.xyz/docs/core/all-commands/][All commands]]
 
 Paginated command responses can be auto-deleted...
 
